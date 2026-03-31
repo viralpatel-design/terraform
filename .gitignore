@@ -1,0 +1,30 @@
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# ─── Terraform Directory (providers, modules cache) ───────────────────────
+**/.terraform/*
+
+# ─── Terraform Lock File (optional: comment if you want to keep it) ───────
+# .terraform.lock.hcl
+
+# ─── Provisioned folder (private keys etc.) ───────────────────────────────
+**/provisioned/
+
+# ─── Sensitive PEM files ───────────────────────────────────────────────────
+*.pem
+
+*.terragrunt-cache 
+*.terragrunt-cache*
+*/.terragrunt-cache/* 
+
+
+# ─── Crash logs ────────────────────────────────────────────────────────────
+crash.log
+
+# ─── Override files ────────────────────────────────────────────────────────
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
